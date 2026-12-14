@@ -34,7 +34,7 @@ Para executar o projeto, é necessário ter instalado:
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/dashboardRickAndMorty.git
+git clone https://github.com/Marxbcm/dashboardRickAndMorty.git
 ```
 
 2. Entre na pasta do projeto:
